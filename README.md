@@ -43,9 +43,9 @@ This project presents an interactive Power BI dashboard designed to analyze e-co
 ## Project Files
 
 - E-Commerce Sales Dashboard.pbix
-- Dataset.csv
+- Sample-Superstore.csv
 - Dashboard_Screenshot.png
-- Visual_Summary.pdf
+- Visual Summary of E-Commerce Sales Dashboard.pdf
 - README.md
 
 ---
